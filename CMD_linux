@@ -1,6 +1,6 @@
-#To open the terminal
-ctrl+alt+t
-#sudo :-sudo (Super User DO) is a Linux command that allows a normal user to execute commands with administrator (root) privileges.
+# To open the terminal
+        ctrl+alt+t
+# sudo :-sudo (Super User DO) is a Linux command that allows a normal user to execute commands with administrator (root) privileges.
         Normally, only the root user can perform critical system tasks like installing software or modifying system files. sudo temporarily grants those permissions.
         Examples:
 
@@ -12,9 +12,9 @@ ctrl+alt+t
                     sudo reboot
         Example 4 – Open root shell
                     sudo -i
-#apt:-apt (Advanced Package Tool)
-    apt is the built-in Package Manager for Debian-based systems (like Ubuntu, Kali, or Mint). If you think of your Linux OS as a smartphone, apt is the command-line version of the App Store.
-    It handles installing, updating, and removing software. Because installing software affects the whole system, apt is almost always used with sudo.
+# apt :-apt (Advanced Package Tool)
+        apt is the built-in Package Manager for Debian-based systems (like Ubuntu, Kali, or Mint). If you think of your Linux OS as a smartphone, apt is the command-line version of the App Store.
+        It handles installing, updating, and removing software. Because installing software affects the whole system, apt is almost always used with sudo.
        
         Command	Purpose
         apt update--->Updates package list  //checks for the new updates 
@@ -25,6 +25,18 @@ ctrl+alt+t
         apt show --->	Show package info
 
 
-cd (Change Directory) is a Linux command used to move from one directory to another directory in the file system.
+# cd (Change Directory) is a Linux command used to move from one directory to another directory in the file system.
 
-ls (List) is a Linux command used to display files and directories inside a folder.
+# ls --->(List) is a Linux command used to display files and directories inside a folder.
+# pwd ---> shows the current directory path where you are working in the Linux filesystem.
+# mkdir --->It will create the folder
+        ex: to remove the folder use " rmdir file_name" but this wont work for the files for the files just use "rm file_name"
+#touch ---> Create an empty file (Note the difference between file and folder)
+        ex: to remove the file use "rm file_name"
+# cp ---> (copy filw)Copies files or directories from one location to another.
+
+        ex: cp file.txt backup.txt
+            cp -r folder1 folder2
+# mv ---> (move or rename)
+        ex : mv file.txt /home/praveen/Documents   --> here we moving the file
+        ex : mv file.txt newfile.txt --> rename the file
